@@ -120,22 +120,22 @@ Heute habe ich das meiste vom Morgen am python essentials Kurs gearbeitet. Ich h
 ### Planung 27.11.2026
 
 
-- [ ] Python Modul zwei mindestens bis zur hälfte Arbeiten.
-- [ ] Am HTB Kurs zu Linux weiter machen.
+- [X] Python Modul zwei mindestens bis zur hälfte Arbeiten.
+- [X] Am HTB Kurs zu Linux weiter machen.
 - [ ] Mindestens ein Modultest im Python Modul abschliessen.
 
 
 #### Tagesreflexion
 
 
-...Ihr Text...
+Heute habe ich viel mehr am HTB kurs gearbeitet als am Python Modul, ich fand dass die Aufgaben und die Therie von Heute sehr spannend. Ich konnte deswegen leider nicht genug weitermachen am Python Modul und konnte den Modultest noch nicht machen
 
 ### Planung 04.12.2026
 
 
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
+- [ ] Python Modultest machen.
+- [ ] Python Modul Weitermachen bis mind. kapitel 3.
+- [ ] HTB Modul wenn möglich abschliessen.
 
 
 #### Tagesreflexion
