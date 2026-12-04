@@ -133,22 +133,22 @@ Heute habe ich viel mehr am HTB kurs gearbeitet als am Python Modul, ich fand da
 ### Planung 04.12.2026
 
 
-- [ ] Python Modultest machen.
-- [ ] Python Modul Weitermachen bis mind. kapitel 3.
+- [X] Python Modultest machen.
+- [X] Python Modul Weitermachen bis mind. kapitel 3.
 - [ ] HTB Modul wenn möglich abschliessen.
 
 
 #### Tagesreflexion
 
 
-...Ihr Text...
+Heute habe ich an beiden modulen weiter gemacht, jedoch grössten teils am Python modul. Ich konnte leider das htb modul noch nicht abschliessen. Ich nehme mir vor dies nächstes mal zu machen.
 
 ### Planung 11.12.2026
 
 
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
+- [ ] HTB Modul Abschliessen
+- [ ] Cisco academy Python kapitel 2.2 abschliessen und kapitel 2.3 wenn möglich auch
+- [ ] Kapitel tests des kapitels 2.2 bestehen.
 
 
 #### Tagesreflexion
