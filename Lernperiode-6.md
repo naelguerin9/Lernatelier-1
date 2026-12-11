@@ -63,6 +63,16 @@ Wenn Sie an einem Tag gefehlt haben, schreiben Sie direkt unter die
 Tagesüberschrift eines dieser Schlüsselwörter allein auf eine Zeile:
 absence, absent, Absenz, abwesend, krank, Krankheit.
 -->
+### Planung 23.10.2026
+
+- [X] Abwesend
+- [X] Abwesend
+- [X] Abwesend
+
+
+#### Tagesreflexion
+
+Abwesend Abwesend Abwesend
 
 ### Planung 30.10.2026
 <!--
