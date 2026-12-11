@@ -29,7 +29,7 @@ Wo stehen Sie mit Ihren Noten? In welchen Modulen waren Sie besonders stark;
 in welchen sind die ungenügend? Welche davon sind besonders wichtig?
 -->
 
-Ich bin bis jetzt eigentlich mit meinen Noten zufrieden. Ich habe in mathe eine sehr gute Note erreichen können.
+Ich bin bis jetzt eigentlich mit meinen Noten zufrieden. Ich habe in mathe eine sehr gute Note erreichen können. Ich habe bis jetzt einen guten schnitt. ich habe in allen fächer einen schnitt über 4.5 ausser in den finanzfächer SWIR und FRW
 
 ### Veränderungen
 <!--
@@ -122,7 +122,7 @@ Heute habe ich das meiste vom Morgen am python essentials Kurs gearbeitet. Ich h
 
 - [X] Python Modul zwei mindestens bis zur hälfte Arbeiten.
 - [X] Am HTB Kurs zu Linux weiter machen.
-- [ ] Mindestens ein Modultest im Python Modul abschliessen.
+- [X] Mindestens ein Modultest im Python Modul abschliessen.
 
 
 #### Tagesreflexion
@@ -135,7 +135,7 @@ Heute habe ich viel mehr am HTB kurs gearbeitet als am Python Modul, ich fand da
 
 - [X] Python Modultest machen.
 - [X] Python Modul Weitermachen bis mind. kapitel 3.
-- [ ] HTB Modul wenn möglich abschliessen.
+- [X] HTB Modul wenn möglich abschliessen.
 
 
 #### Tagesreflexion
@@ -146,22 +146,22 @@ Heute habe ich an beiden modulen weiter gemacht, jedoch grössten teils am Pytho
 ### Planung 11.12.2026
 
 
-- [ ] HTB Modul Abschliessen
-- [ ] Cisco academy Python kapitel 2.2 abschliessen und kapitel 2.3 wenn möglich auch
-- [ ] Kapitel tests des kapitels 2.2 bestehen.
+- [X] HTB Modul Abschliessen
+- [X] Cisco academy Python kapitel 2.2 abschliessen und kapitel 2.3 wenn möglich auch
+- [X] Kapitel tests des kapitels 2.2 bestehen.
 
 
 #### Tagesreflexion
 
+Heute Habe ich als erstes das HTB Modul erfolgreich abeschlossen. Als nächstes habe ich am Python Modul gearbeitet ich habe die session 2.2 abgeschlossen und habe gelernt wie strings, ints und floats funktionieren. Die Session 2.3 konnte ich heute auch gleich abschliessen. Diese session war aber eher kurz.
 
-...Ihr Text...
 
 ### Planung 18.12.2026
 
 
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
+- [ ] Session 2.4 abschliessen
+- [ ] Neue Session 2.5 anfangen
+- [ ] Ein neues Thema finden. Programier sprache oder Projekt.
 
 
 #### Tagesreflexion
