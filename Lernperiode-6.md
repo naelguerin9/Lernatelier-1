@@ -169,28 +169,16 @@ Heute Habe ich als erstes das HTB Modul erfolgreich abeschlossen. Als nächstes 
 ### Planung 18.12.2026
 
 
-- [ ] Session 2.4 abschliessen
-- [ ] Neue Session 2.5 anfangen
-- [ ] Ein neues Thema finden. Programier sprache oder Projekt.
+- [X] Session 2.4 abschliessen
+- [X] Neue Session 2.5 anfangen
+- [X] Ein neues Thema finden. Programier sprache oder Projekt.
 
 
 #### Tagesreflexion
 
 
-...Ihr Text...
+Heute habe ich die Sektion 2.4 erfolgreich abgeschlossen. Dort ging es um Variables in Python wie man sie erstallt wie man sie nutzt usw. Danach habe ich die Sektion 2.5 einmal angefangen. Als neues Projekt oder Programmierspravhe habe ich mich entschieden ein Kurs zu Javascript zu machen.
 
-### Planung 25.12.2026
-
-
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
-
-
-#### Tagesreflexion
-
-
-...Ihr Text...
 
 ## Lernperiode Reflexion
 <!--
@@ -201,4 +189,4 @@ Zukunft mit aus dieser Lernperiode?
 Umfang: 100 - 200 Wörter (ungefähr 6 - 12 Sätze)
 -->
 
-...Ihr Text...
+In dieser Lernperiode habe ich vieles neues Gelernt. Ich habe meine C# skills verbessert habe die basics zur anwendung von Linux gelernt indem ich in der Hack the Box Academy ein Modul dazu abgeschlossen habe. Dazu habe ich jetzt noch in der Cisco Networking academy mit dem Python essentials angefangen was ich in der nächsten Lernperiode abschliessen will. Ich denke ich war in dieser Lernperiode ziemlich effizient aber verbessern kann ich mich trotzdem. Ich versuche in Zukunft vieleicht einwenig schneller zu Arbeiten, sodass ich mehr stoff in kürzerer Zeit lernen kann. Ich nehme mir vor für die nächste Lernperiode der angefangene Kurs über Python abzuschliessen. Zu dem möchte ich etwas anfangen was mit Java skript zu tun hat.
